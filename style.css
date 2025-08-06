@@ -1,0 +1,464 @@
+/* Base Styles */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(120deg, rgb(0, 20, 94), rgb(30, 152, 156));
+  color: #ededed;
+}
+
+/* Header / Navbar */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  background: linear-gradient(120deg, rgb(28, 111, 159), rgb(11, 92, 95));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 25px;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  opacity: 0;
+  animation: slideRight 1s ease forwards;
+}
+
+.navbar a {
+  font-size: 18px;
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  opacity: 0;
+  animation: slideTop 0.5s ease forwards;
+  animation-delay: calc(0.2s * var(--i));
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #0ef;
+}
+
+ /* Home Section */
+
+.Home {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 10% 50px;
+  min-height: 100vh;
+}
+
+
+
+
+.Home-content {
+  max-width: 600px;
+  margin-bottom: 20px;
+}
+
+.Home-content h3 {
+  font-size: 28px;
+  font-weight: 700;
+  opacity: 0;
+  animation: slideBottom 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.Home-content h3 span {
+  color: #0ef;
+}
+
+.Home-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin: 10px 0;
+  opacity: 0;
+  animation: slideRight 1s ease forwards;
+  animation-delay: 1s;
+}
+
+.Home-content p {
+  font-size: 18px;
+  opacity: 0;
+  animation: slideLeft 1s ease forwards;
+  animation-delay: 1s;
+}
+
+.home-sci a {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 2px solid #0ef;
+  border-radius: 50%;
+  font-size: 20px;
+  color: #0ef;
+  text-decoration: none;
+  transition: 0.5s ease;
+  opacity: 0;
+  animation: slideLeft 1s ease forwards;
+  animation-delay: calc(0.2s * var(--i));
+  margin: 30px 10px 30px 0;
+}
+
+.home-sci a:hover {
+  background: #0ef;
+  color: #081b29;
+}
+
+.btn-box {
+  display: inline-block;
+  padding: 12px 28px;
+  background: rgb(52, 200, 210);
+  border-radius: 40px;
+  font-size: 16px;
+  color: #081b29;
+  text-decoration: none;
+  font-weight: 600;
+  opacity: 0;
+  animation: slideTop 1s ease forwards;
+  animation-delay: 2s;
+  box-shadow: 0 0 5px #0ef, 0 0 25px #0ef;
+}
+
+.btn-box:hover {
+  box-shadow: 0 0 5px cyan, 0 0 15px cyan, 0 0 25px cyan;
+}
+
+/* Profile Image */
+.image {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background-image: url("vijay_pic.jpg");
+  background-size: cover;
+  background-position: center;
+  border: 2px solid white;
+  box-shadow: 0 0 40px #c46de7, 0 0 70px #eeff00, 0 0 100px cyan;
+  padding-bottom: 20px;
+}
+
+/* Section Styling */
+.section {
+  padding: 50px 10%;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+.section h2 {
+  font-size: 36px;
+  color: #0ef;
+  margin-bottom: 20px;
+  text-align: center;
+  animation: slideBottom 1s ease forwards;
+}
+
+.section ul {
+  list-style-type: disc;
+  padding-left: 40px;
+}
+
+.section p,
+.section li {
+  animation: slideLeft 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+/* Resume Button */
+.resume-box {
+  display: inline-block;
+  margin: 30px auto 0;
+  padding: 10px 70px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #081b29;
+  background: #0ef;
+  border-radius: 40px;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 0 5px #0ef, 0 0 10px #0ef;
+}
+#about {
+  text-align: center;
+}
+
+
+.resume-box:hover {
+  background: #00ffff;
+  box-shadow: 0 0 5px #0ef, 0 0 15px #0ef;
+  color: #000;
+}
+
+/* Projects Section */
+.project {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 20px;
+  border-left: 4px solid #0ef;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #0ef2;
+  margin-bottom: 30px;
+  animation: slideRight 1s ease forwards;
+  animation-delay: 0.6s;
+}
+
+.project h3 {
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.project p {
+  font-size: 16px;
+  color: #ccc;
+}
+
+/* Contact Section */
+.contact-section {
+  text-align: center;
+}
+
+.center-text {
+  margin-bottom: 20px;
+  font-size: 18px;
+  animation: slideBottom 1s ease forwards;
+}
+
+.contact-info {
+  list-style: none;
+  margin-bottom: 30px;
+  font-size: 18px;
+  padding: 0;
+}
+
+.contact-info li {
+  margin-bottom: 12px;
+  animation: slideLeft 1s ease forwards;
+}
+
+.contact-info a {
+  color: #0ef;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+.contact-form {
+  max-width: 600px;
+  margin: 30px auto 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  box-shadow: 0 0 10px #0ef2;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #1d3e4e;
+  color: #fff;
+  box-shadow: 0 0 10px #fff;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.message-box {
+  align-self: center;
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #081b29;
+  background: #0ef;
+  border-radius: 40px;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 0 5px #0ef, 0 0 10px #0ef;
+}
+
+.message-box:hover {
+  background: #00ffff;
+  box-shadow: 0 0 15px #0ef;
+  color: #000;
+}
+
+/* Footer */
+.footer {
+  background: #1e4967;
+  color: #ededed;
+  text-align: center;
+  padding: 30px 10% 20px;
+  font-size: 16px;
+  border-top: 1px solid #0ef3;
+}
+
+.footer-content p {
+  margin-bottom: 10px;
+}
+
+.footer-links {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  margin: 0 10px;
+  color: #0ef;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.back-to-top{
+  color: #0ef;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.footer-social a {
+  display: inline-block;
+  margin: 0 8px;
+  color: #0ef;
+  font-size: 20px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+
+/* Animations */
+@keyframes slideRight {
+  0% { transform: translateX(-100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideLeft {
+  0% { transform: translateX(100px); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes slideTop {
+  0% { transform: translateY(100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideBottom {
+  0% { transform: translateY(-100px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* Media Queries */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .Home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image {
+    margin-top: 30px;
+  }
+
+  .navbar a {
+    font-size: 16px;
+    margin-left: 15px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    padding: 10px 5%;
+  }
+
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar a {
+    margin: 7px;
+    font-size: 12px;
+  }
+
+  .Home-content h1 {
+    font-size: 32px;
+  }
+
+  .Home-content h3 {
+    font-size: 22px;
+  }
+
+  .Home-content p {
+    font-size: 16px;
+  }
+
+  .image {
+    width: 200px;
+    height: 200px;
+  }
+
+  .section {
+    padding: 50px 5%;
+    font-size: 16px;
+  }
+
+  .section h2 {
+    font-size: 28px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-links a {
+    margin: 5px 10px;
+  }
+
+  .footer-social a {
+    font-size: 18px;
+  }
+}
